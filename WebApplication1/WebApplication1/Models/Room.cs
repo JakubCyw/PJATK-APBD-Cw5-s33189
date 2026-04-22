@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace DefaultNamespace;
+namespace WebApplication1.Models;
 
 public class Room
 {
